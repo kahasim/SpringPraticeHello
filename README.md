@@ -1,0 +1,2 @@
+# SpringPraticeHello
+Practice Spring Project
